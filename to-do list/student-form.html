@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Form</title>
+    <link rel="stylesheet" href="student-form.css">
+</head>
+
+<body class="bodyy">
+
+<div class="student">
+
+    <h1>Student Form</h1>
+
+    <div>
+        <label>Name:</label>
+        <input type="text" placeholder="Name" id="namee">
+    </div>
+
+    <div class="gender-box">
+        <label class="title">Gender:</label>
+
+        <label class="option">
+            <input type="radio" name="gender" value="Female"> Female
+        </label>
+
+        <label class="option">
+            <input type="radio" name="gender" value="Male"> Male
+        </label>
+    </div>
+
+    <div>
+        <label>Course:</label>
+        <input type="text" placeholder="Course" id="course">
+    </div>
+
+    <div>
+        <label>Email:</label>
+        <input type="email" placeholder="Email" id="email">
+    </div>
+
+    <div>
+        <label>Age:</label>
+        <input type="number" placeholder="Age" id="age">
+    </div>
+
+    <br>
+
+    <button onclick="datas()" style="background-color:palevioletred;">Save</button>
+
+</div>
+
+<br>
+
+<table border="1">
+
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Age</th>
+            <th>Course</th>
+            <th>Gender</th>
+            <th>Email</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+
+    <tbody id="add">
+    </tbody>
+
+</table>
+
+<script src="student-form.js"></script>
+
+</body>
+</html>

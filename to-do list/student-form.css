@@ -1,0 +1,54 @@
+table,th,td
+{
+    border: 1px solid black;
+}
+
+table {
+  border-collapse: collapse;
+}
+
+.student div{
+    margin: 5px;
+    
+
+}
+
+.student label{
+    display: inline-block;
+    width: 100px;
+    
+}
+.student input{
+    width: 100px;
+}
+
+.bodyy{
+    background-color: pink;
+    
+}
+
+.delete-btn{
+    background-color: red;
+     color:white;
+     cursor: pointer;
+     border: none;
+}
+.gender-box{
+    display:flex;
+    align-items:center;
+    margin:15px;
+}
+
+.form-label{
+    width:120px;
+    font-size:20px;
+}
+
+.gender-options{
+    display:flex;
+    gap:30px;
+}
+
+.gender-options input{
+    margin-right:5px;
+}
